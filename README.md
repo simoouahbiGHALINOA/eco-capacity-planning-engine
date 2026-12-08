@@ -1,5 +1,7 @@
-# Sonya Moisset
+# ECO-SYS Capacity Planning Engine
 
-![ Sonya Moisset ](https://github.com/SonyaMoisset.png?size=200)
+**Domain:** Compute and acceleration
 
-GitHub profile: https://github.com/SonyaMoisset
+**Project concept:** Explore workload placement, performance telemetry, capacity planning, and CPU/GPU resource orchestration.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
