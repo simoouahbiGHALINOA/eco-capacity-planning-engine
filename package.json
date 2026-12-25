@@ -1,5 +1,5 @@
 {
-  "name": "eco-capacity-planning-engine",
+  "name": "@eco/capacity-planning-engine",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
